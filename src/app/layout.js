@@ -91,7 +91,7 @@ export default function RootLayout({ children }) {
             <Provider store={store}>
               {isHome && <Header />}
               {children}
-              <Contact /> 
+              {/* <Contact />  */}
               <Footer />
             </Provider>
           </div>

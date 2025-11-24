@@ -26,6 +26,7 @@ const Home = () => {
       <Clients />
       <WhyGTF />
       <OurWork />
+      <Contact />
       {/* <Solutions /> */}
     </div>
   );
