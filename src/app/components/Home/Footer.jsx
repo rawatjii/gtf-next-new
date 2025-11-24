@@ -410,7 +410,7 @@ const Footer = () => {
           <h3 className="md:text-[15px] text-[12px]">
             © 2025 GTF Technologies
           </h3>
-        </div>
+        </div> 
       </footer>
     </>
   );
